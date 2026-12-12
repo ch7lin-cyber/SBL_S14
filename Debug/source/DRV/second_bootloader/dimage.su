@@ -1,4 +1,4 @@
 ../source/DRV/second_bootloader/dimage.c:14:6:dump_hdr	16	static
 ../source/DRV/second_bootloader/dimage.c:25:5:image_get_hdr	24	static
-../source/DRV/second_bootloader/dimage.c:40:12:_crc_check	112	static
+../source/DRV/second_bootloader/dimage.c:40:12:_crc_check	120	static
 ../source/DRV/second_bootloader/dimage.c:113:5:image_scan	64	static

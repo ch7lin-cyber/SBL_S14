@@ -4,7 +4,7 @@
 ../usb/device/class/usb_device_class.c:223:21:USB_DeviceClassGetHandleByControllerId	24	static
 ../usb/device/class/usb_device_class.c:287:14:USB_DeviceClassGetDeviceHandle	24	static
 ../usb/device/class/usb_device_class.c:321:14:USB_DeviceClassEvent	32	static
-../usb/device/class/usb_device_class.c:381:14:USB_DeviceClassCallback	24	static
-../usb/device/class/usb_device_class.c:433:14:USB_DeviceClassInit	32	static
-../usb/device/class/usb_device_class.c:515:14:USB_DeviceClassDeinit	32	static
-../usb/device/class/usb_device_class.c:582:14:USB_DeviceClassGetSpeed	16	static
+../usb/device/class/usb_device_class.c:387:14:USB_DeviceClassCallback	24	static
+../usb/device/class/usb_device_class.c:439:14:USB_DeviceClassInit	32	static
+../usb/device/class/usb_device_class.c:521:14:USB_DeviceClassDeinit	32	static
+../usb/device/class/usb_device_class.c:588:14:USB_DeviceClassGetSpeed	16	static

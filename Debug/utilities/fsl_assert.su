@@ -1,1 +1,2 @@
-c:\nxp\mcuxpressoide_11.7.0_9198\ide\plugins\com.nxp.mcuxpresso.tools.win32_11.7.0.202209140929\tools\redlib\include\assert.h:28:6:__assertion_failed	8	static
+../utilities/fsl_assert.c:15:28:fsl_assert_hook	0	static
+C:/nxp/MCUXpressoIDE_11.10.0_3148/ide/plugins/com.nxp.mcuxpresso.tools.win32_11.10.0.202311280810/tools/redlib/include/assert.h:28:6:__assertion_failed	8	static

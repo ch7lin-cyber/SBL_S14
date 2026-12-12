@@ -1,4 +1,5 @@
-../source/DRV/second_bootloader/_my_mcuBoot_Process.c:58:13:mcuboot_reset	0	static
+E:\my2\SBL_LPC55S14_Project\CMSIS/core_cm33.h:2711:34:__NVIC_SystemReset	0	static
+../source/DRV/second_bootloader/_my_mcuBoot_Process.c:58:13:mcuboot_reset	8	static
 ../source/DRV/second_bootloader/_my_mcuBoot_Process.c:76:13:mcuboot_complete	24	static
 ../source/DRV/second_bootloader/_my_mcuBoot_Process.c:14:6:JumpToImage	8	static
 ../source/DRV/second_bootloader/_my_mcuBoot_Process.c:64:13:mcuboot_jump	8	static

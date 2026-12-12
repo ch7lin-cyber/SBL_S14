@@ -57,25 +57,12 @@ void BOARD_InitBootPins(void);
  * @brief Selects pin function.: Alternative connection 7. */
 #define PIO0_22_FUNC_ALT7 0x07u
 
-/*! @name USB0_3V3 (number 61), USB0_3V3
-  @{ */
-/* @} */
-
-/*! @name USB0_DP (number 62), USB0_DP
-  @{ */
-/* @} */
-
-/*! @name USB0_DM (number 63), USB0_DM
-  @{ */
-/* @} */
-
-/*! @name USB0_VSS (number 64), USB0_VSS
-  @{ */
-/* @} */
-
 /*! @name USB0_VBUS (number 50), USB0_VBUS
   @{ */
-/* @} */
+#define BOARD_INITPINS_USB0_VBUS_PORT 0U                   /*!<@brief PORT peripheral base pointer */
+#define BOARD_INITPINS_USB0_VBUS_PIN 22U                   /*!<@brief PORT pin number */
+#define BOARD_INITPINS_USB0_VBUS_PIN_MASK (1U << 22U)      /*!<@brief PORT pin mask */
+                                                           /* @} */
 
 /*! @name PIO0_18 (number 38), LV1
   @{ */
@@ -90,11 +77,17 @@ void BOARD_InitBootPins(void);
 
 /*! @name SWDIO (number 5), SWDIO
   @{ */
-/* @} */
+#define BOARD_INITPINS_SWDIO_PORT 0U                   /*!<@brief PORT peripheral base pointer */
+#define BOARD_INITPINS_SWDIO_PIN 12U                   /*!<@brief PORT pin number */
+#define BOARD_INITPINS_SWDIO_PIN_MASK (1U << 12U)      /*!<@brief PORT pin mask */
+                                                       /* @} */
 
 /*! @name SWCLK (number 6), SWCLK
   @{ */
-/* @} */
+#define BOARD_INITPINS_SWCLK_PORT 0U                   /*!<@brief PORT peripheral base pointer */
+#define BOARD_INITPINS_SWCLK_PIN 11U                   /*!<@brief PORT pin number */
+#define BOARD_INITPINS_SWCLK_PIN_MASK (1U << 11U)      /*!<@brief PORT pin mask */
+                                                       /* @} */
 
 /*!
  * @brief Configures pin routing and optionally pin electrical features.

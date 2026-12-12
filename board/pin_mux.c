@@ -7,11 +7,11 @@
 /*
  * TEXT BELOW IS USED AS SETTING FOR TOOLS *************************************
 !!GlobalInfo
-product: Pins v13.0
+product: Pins v16.0
 processor: LPC55S14
 package_id: LPC55S14JBD64
 mcu_data: ksdk2_0
-processor_version: 13.0.1
+processor_version: 16.3.0
 pin_labels:
 - {pin_num: '38', pin_signal: PIO0_18/FC4_CTS_SDA_SSEL0/CTIMER1_MAT0/SCT0_OUT1/PLU_IN3/SECURE_GPIO0_18/ACMP0_C, label: LV1, identifier: LV1}
 - {pin_num: '50', pin_signal: PIO0_22/FC6_TXD_SCL_MISO_WS/UTICK_CAP1/CT_INP15/SCT0_OUT3/USB0_VBUS/PLU_OUT7/SECURE_GPIO0_22, label: USB0_VBUS, identifier: USB0_VBUS}

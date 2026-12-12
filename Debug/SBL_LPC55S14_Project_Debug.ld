@@ -1,12 +1,11 @@
 /*
  * GENERATED FILE - DO NOT EDIT
- * Copyright (c) 2008-2013 Code Red Technologies Ltd,
- * Copyright 2015, 2018-2019 NXP
- * (c) NXP Semiconductors 2013-2026
+ * Copyright 2008-2013 Code Red Technologies Ltd,
+ * Copyright 2013-2026 NXP
  * Generated linker script file for LPC55S14
  * Created from linkscript.ldt by FMCreateLinkLibraries
  * Using Freemarker v2.3.30
- * MCUXpresso IDE v11.7.0 [Build 9198] [2023-01-17] on Dec 12, 2026, 10:53:56 PM
+ * MCUXpresso IDE v11.10.0 [Build 3148] [2024-07-03] on 2026年12月12日 下午11:02:24
  */
 
 INCLUDE "SBL_LPC55S14_Project_Debug_library.ld"
@@ -142,7 +141,7 @@ SECTIONS
     } > SRAM AT>PROGRAM_FLASH
 
     /* BSS section for USB_RAM */
-    .bss_RAM2 : ALIGN(4)
+    .bss_RAM2 (NOLOAD) : ALIGN(4)
     {
        PROVIDE(__start_bss_RAM2 = .) ;
        PROVIDE(__start_bss_USB_RAM = .) ;
@@ -156,7 +155,7 @@ SECTIONS
     } > USB_RAM AT> USB_RAM
 
     /* BSS section for SRAMX */
-    .bss_RAM3 : ALIGN(4)
+    .bss_RAM3 (NOLOAD) : ALIGN(4)
     {
        PROVIDE(__start_bss_RAM3 = .) ;
        PROVIDE(__start_bss_SRAMX = .) ;
@@ -170,7 +169,7 @@ SECTIONS
     } > SRAMX AT> SRAMX
 
     /* MAIN BSS SECTION */
-    .bss : ALIGN(4)
+    .bss (NOLOAD) : ALIGN(4)
     {
         _bss = .;
         PROVIDE(__start_bss_RAM = .) ;

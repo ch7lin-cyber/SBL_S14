@@ -6,11 +6,11 @@
 /* clang-format off */
 /* TEXT BELOW IS USED AS SETTING FOR TOOLS *************************************
 !!GlobalInfo
-product: Peripherals v12.0
+product: Peripherals v15.0
 processor: LPC55S14
 package_id: LPC55S14JBD64
 mcu_data: ksdk2_0
-processor_version: 13.0.1
+processor_version: 16.3.0
 functionalGroups:
 - name: BOARD_InitPeripherals
   UUID: 63f29184-4083-4575-9dae-08c5f399d674
@@ -25,6 +25,7 @@ component:
 - global_system_definitions:
   - user_definitions: ''
   - user_includes: ''
+  - global_init: ''
  * BE CAREFUL MODIFYING THIS COMMENT - IT IS YAML SETTINGS FOR TOOLS **********/
 
 /* TEXT BELOW IS USED AS SETTING FOR TOOLS *************************************
@@ -62,7 +63,7 @@ instance:
 - type: 'nvic'
 - mode: 'general'
 - custom_name_enabled: 'false'
-- type_id: 'nvic_57b5eef3774cc60acaede6f5b8bddc67'
+- type_id: 'nvic'
 - functional_group: 'BOARD_InitPeripherals'
 - peripheral: 'NVIC'
 - config_sets:

@@ -1,12 +1,11 @@
 /*
  * GENERATED FILE - DO NOT EDIT
- * Copyright (c) 2008-2013 Code Red Technologies Ltd,
- * Copyright 2015, 2018-2019 NXP
- * (c) NXP Semiconductors 2013-2026
+ * Copyright 2008-2013 Code Red Technologies Ltd,
+ * Copyright 2013-2026 NXP
  * Generated linker script file for LPC55S14
  * Created from memory.ldt by FMCreateLinkMemory
  * Using Freemarker v2.3.30
- * MCUXpresso IDE v11.7.0 [Build 9198] [2023-01-17] on Dec 12, 2026, 10:53:56 PM
+ * MCUXpresso IDE v11.10.0 [Build 3148] [2024-07-03] on 2026年12月12日 下午11:02:24
  */
 
 MEMORY

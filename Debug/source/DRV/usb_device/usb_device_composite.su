@@ -1,8 +1,9 @@
+E:\my2\SBL_LPC55S14_Project\CMSIS/core_cm33.h:2390:22:__NVIC_EnableIRQ	0	static
 ../source/DRV/usb_device/usb_device_composite.c:184:26:USB0_GetClockSource	0	static
 ../source/DRV/usb_device/usb_device_composite.c:385:13:USB_DeviceClockInit	8	static
 ../source/DRV/usb_device/usb_device_composite.c:803:14:USB_UpdateInterfaceSetting	16	static
 ../source/DRV/usb_device/usb_device_composite.c:560:21:USB_DeviceCallback	8	static
 ../source/DRV/usb_device/usb_device_composite.c:371:6:USB0_IRQHandler	8	static
-../source/DRV/usb_device/usb_device_composite.c:500:6:USB_DeviceIsrEnable	0	static
+../source/DRV/usb_device/usb_device_composite.c:500:6:USB_DeviceIsrEnable	8	static
 ../source/DRV/usb_device/usb_device_composite.c:835:14:USB_DeviceApplicationInit	16	static
 ../source/DRV/usb_device/usb_device_composite.c:988:6:USB_DeviceTasks	8	static
