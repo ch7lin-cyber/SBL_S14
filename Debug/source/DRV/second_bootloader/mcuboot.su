@@ -1,0 +1,3 @@
+../source/DRV/second_bootloader/mcuboot.c:13:13:_usb_dec_cb	0	static
+../source/DRV/second_bootloader/mcuboot.c:256:6:mcuboot_recv	24	static
+../source/DRV/second_bootloader/mcuboot.c:266:6:mcuboot_init	8	static

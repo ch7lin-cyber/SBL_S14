@@ -1,0 +1,5 @@
+../source/DRV/usb_device/usb_device_descriptor.c:404:31:getEndpointSetting	8	static
+../source/DRV/usb_device/usb_device_descriptor.c:336:14:USB_DeviceGetDeviceDescriptor	0	static
+../source/DRV/usb_device/usb_device_descriptor.c:355:14:USB_DeviceGetConfigurationDescriptor	0	static
+../source/DRV/usb_device/usb_device_descriptor.c:368:14:USB_DeviceGetStringDescriptor	8	static
+../source/DRV/usb_device/usb_device_descriptor.c:467:14:USB_DeviceSetSpeed	24	static

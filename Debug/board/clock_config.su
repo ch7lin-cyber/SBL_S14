@@ -1,0 +1,6 @@
+../board/clock_config.c:67:6:BOARD_BootClockFRO12M	16	static
+../board/clock_config.c:114:6:BOARD_BootClockFROHF96M	16	static
+../board/clock_config.c:168:6:BOARD_BootClockPLL100M	48	static
+../board/clock_config.c:256:6:BOARD_BootClockPLL150M	56	static
+../board/clock_config.c:43:6:BOARD_InitBootClocks	8	static
+../board/clock_config.c:336:6:BOARD_BootClockPLL1_150M	48	static

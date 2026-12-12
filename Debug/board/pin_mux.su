@@ -1,0 +1,2 @@
+../board/pin_mux.c:69:6:BOARD_InitPins	16	static
+../board/pin_mux.c:38:6:BOARD_InitBootPins	8	static

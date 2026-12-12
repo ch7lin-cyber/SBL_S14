@@ -1,0 +1,8 @@
+../source/DRV/usb_device/usb_device_interface_0_cic_vcom.c:173:13:_usb_sbl_handle_cmd	88	static
+../source/DRV/usb_device/usb_device_interface_0_cic_vcom.c:277:6:_usb_mcuboot_proc	48	static
+../source/DRV/usb_device/usb_device_interface_0_cic_vcom.c:355:6:USB_DeviceInterface0CicVcomTask	8	static
+../source/DRV/usb_device/usb_device_interface_0_cic_vcom.c:410:14:USB_DeviceInterface0CicVcomCallback	8	static
+../source/DRV/usb_device/usb_device_interface_0_cic_vcom.c:656:14:USB_DeviceInterface0CicVcomSetConfiguration	8	static
+../source/DRV/usb_device/usb_device_interface_0_cic_vcom.c:672:14:USB_DeviceInterface0CicVcomSetInterface	0	static
+../source/DRV/usb_device/usb_device_interface_0_cic_vcom.c:684:14:USB_DeviceInterface1DicVcomSetInterface	0	static
+../source/DRV/usb_device/usb_device_interface_0_cic_vcom.c:695:14:USB_DeviceInterface0CicVcomInit	0	static

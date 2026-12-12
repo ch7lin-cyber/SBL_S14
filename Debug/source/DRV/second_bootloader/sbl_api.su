@@ -1,0 +1,5 @@
+../source/DRV/second_bootloader/sbl_api.c:77:6:test	0	static
+../source/DRV/second_bootloader/sbl_api.c:19:6:reinvoke	8	static
+../source/DRV/second_bootloader/sbl_api.c:44:5:sbl_nvm_write	8	static
+../source/DRV/second_bootloader/sbl_api.c:68:6:set_update_flag	24	static
+../source/DRV/second_bootloader/sbl_api.c:51:5:sbl_nvm_init	8	static

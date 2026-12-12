@@ -1,0 +1,15 @@
+../source/DRV/second_bootloader/kptl.c:23:6:crc16_update	8	static
+../source/DRV/second_bootloader/kptl.c:45:6:kptl_create_ping	0	static
+../source/DRV/second_bootloader/kptl.c:51:6:kptl_create_ack	0	static
+../source/DRV/second_bootloader/kptl.c:57:6:kptl_create_nak	0	static
+../source/DRV/second_bootloader/kptl.c:77:10:kptl_cmd_packet_get_size	0	static
+../source/DRV/second_bootloader/kptl.c:112:6:kptl_create_ping_resp_packet	16	static
+../source/DRV/second_bootloader/kptl.c:132:10:kptl_frame_packet_begin	8	static
+../source/DRV/second_bootloader/kptl.c:144:10:kptl_frame_packet_add	16	static
+../source/DRV/second_bootloader/kptl.c:158:10:kptl_frame_packet_final	24	static
+../source/DRV/second_bootloader/kptl.c:63:6:kptl_create_cmd_packet	16	static
+../source/DRV/second_bootloader/kptl.c:82:10:kptl_create_generic_resp_packet	24	static
+../source/DRV/second_bootloader/kptl.c:99:10:kptl_create_property_resp_packet	16	static
+../source/DRV/second_bootloader/kptl.c:173:10:kptl_frame_packet_get_size	0	static
+../source/DRV/second_bootloader/kptl.c:202:5:kptl_decode_init	8	static
+../source/DRV/second_bootloader/kptl.c:223:10:kptl_decode	24	static

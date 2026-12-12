@@ -1,0 +1,4 @@
+../source/DRV/second_bootloader/crc32.c:50:6:crc32_init	0	static
+../source/DRV/second_bootloader/crc32.c:55:6:crc32_generate	4	static
+../source/DRV/second_bootloader/crc32.c:70:6:crc32_complete	0	static
+../source/DRV/second_bootloader/crc32.c:76:10:crc32_compute	24	static

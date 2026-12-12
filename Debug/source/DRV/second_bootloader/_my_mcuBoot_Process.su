@@ -1,0 +1,7 @@
+../source/DRV/second_bootloader/_my_mcuBoot_Process.c:58:13:mcuboot_reset	0	static
+../source/DRV/second_bootloader/_my_mcuBoot_Process.c:76:13:mcuboot_complete	24	static
+../source/DRV/second_bootloader/_my_mcuBoot_Process.c:14:6:JumpToImage	8	static
+../source/DRV/second_bootloader/_my_mcuBoot_Process.c:64:13:mcuboot_jump	8	static
+../source/DRV/second_bootloader/_my_mcuBoot_Process.c:86:5:image_check_and_boot	48	static
+../source/DRV/second_bootloader/_my_mcuBoot_Process.c:192:6:_my_mcuboot_init	8	static
+../source/DRV/second_bootloader/_my_mcuBoot_Process.c:223:6:_my_mcuboot_process	0	static

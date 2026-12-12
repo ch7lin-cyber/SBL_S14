@@ -1,0 +1,13 @@
+../source/DRV/second_bootloader/memory.c:99:17:flash_command_sequence	0	static
+../source/DRV/second_bootloader/memory.c:132:17:flash_check_range	4	static
+../source/DRV/second_bootloader/memory.c:165:10:FLASH_ReadSingleWord	16	static
+../source/DRV/second_bootloader/memory.c:217:10:FLASH_Read2	40	static
+../source/DRV/second_bootloader/memory.c:252:10:FLASH_SetWriteMode	0	static
+../source/DRV/second_bootloader/memory.c:277:10:FLASH_SetReadModes	0	static
+../source/DRV/second_bootloader/memory.c:300:5:memory_init	8	static
+../source/DRV/second_bootloader/memory.c:313:5:memory_erase	16	static
+../source/DRV/second_bootloader/memory.c:327:5:memory_write	16	static
+../source/DRV/second_bootloader/memory.c:345:5:memory_read	24	static
+../source/DRV/second_bootloader/memory.c:351:5:memory_copy	32	static
+../source/DRV/second_bootloader/memory.c:373:10:FLASH_SetcorTest	24	static
+../source/DRV/second_bootloader/memory.c:419:10:FLASH_Test	16	static
