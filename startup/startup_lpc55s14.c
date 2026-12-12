@@ -238,11 +238,27 @@ extern void _vStackBase(void);
 // The vector table.
 // This relies on the linker script to place at correct location in memory.
 //*****************************************************************************
-
-
-
 extern void (* const g_pfnVectors[])(void);
 extern void * __Vectors __attribute__ ((alias ("g_pfnVectors")));
+
+//#define    USE_SECOND_BOOTLOADER
+
+#ifdef    USE_SECOND_BOOTLOADER
+#include <stdint.h>
+#include "dtx_plus_version.h"
+const static uint32_t __deImage_header[] = {
+        0xFEEDA5A5,        // Image marker
+#ifdef DEBUG
+        0x00000001,       // Image type, Normal: 0, NO CRC: 1
+#else
+        0x00000000,        // Image type, Normal: 0, NO CRC: 1
+#endif
+        0x00000000,        // Reserved
+        0x00014F28,        // Image length
+        0xF68B18AA,        // CRC value
+        DTX_PLUS_VERSION,  // Version
+};
+#endif
 
 __attribute__ ((used, section(".isr_vector")))
 void (* const g_pfnVectors[])(void) = {
@@ -256,8 +272,14 @@ void (* const g_pfnVectors[])(void) = {
     UsageFault_Handler,                // The usage fault handler
     SecureFault_Handler,               // The secure fault handler
     0,                                 // ECRP
+#ifdef    USE_SECOND_BOOTLOADER
+    (void*) 0x0FFEB6B6,                        // Enhanced image marker, set to 0x0FFEB6B6 for deImage boot
+    (void*) __deImage_header,                // Pointer to enhanced boot block, set to 0x0 for legacy boot
+#else
     0,                                 // Reserved
     0,                                 // Reserved
+#endif
+
     SVC_Handler,                       // SVCall handler
     DebugMon_Handler,                  // Debug monitor handler
     0,                                 // Reserved
